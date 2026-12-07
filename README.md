@@ -52,26 +52,26 @@ SiAgent is shaped in the open. These contributions explore the same problems acr
 
 | Project | Stars | PR | Status |
 |---------|-------|----|--------|
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | ★ 53,086 | [#22557 feat: migrate llama-index-tools-mcp to mcp 2.x](https://github.com/run-llama/llama_index/pull/22557) | ✓ Merged |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#9269 feat: migrate MCP client and AgentOS server to mcp 2.x](https://github.com/agno-agi/agno/pull/9269) | ✓ Merged |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#8956 fix: add team_id filter to get_team_history for nested team support](https://github.com/agno-agi/agno/pull/8956) | ✓ Merged |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#8726 fix: prevent path traversal in FileSystemKnowledge.get_file (#8624)](https://github.com/agno-agi/agno/pull/8726) | ✓ Merged |
-| [Finb/Bark](https://github.com/Finb/Bark) | ★ 9,656 | [#377 新增推送 URL 和 Key 二维码展示](https://github.com/Finb/Bark/pull/377) | ✓ Merged |
-| [MemMachine/MemMachine](https://github.com/MemMachine/MemMachine) | ★ 3,097 | [#954 feat: use json-repair for LLM output parsing](https://github.com/MemMachine/MemMachine/pull/954) | ✓ Merged |
-| [ormar-orm/ormar](https://github.com/ormar-orm/ormar) | ★ 1,795 | [#297 add：SmallInteger()](https://github.com/ormar-orm/ormar/pull/297) | ✓ Merged |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | ★ 53,180 | [#22557 feat: migrate llama-index-tools-mcp to mcp 2.x](https://github.com/run-llama/llama_index/pull/22557) | ✓ Merged |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#9269 feat: migrate MCP client and AgentOS server to mcp 2.x](https://github.com/agno-agi/agno/pull/9269) | ✓ Merged |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#8956 fix: add team_id filter to get_team_history for nested team support](https://github.com/agno-agi/agno/pull/8956) | ✓ Merged |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#8726 fix: prevent path traversal in FileSystemKnowledge.get_file (#8624)](https://github.com/agno-agi/agno/pull/8726) | ✓ Merged |
+| [Finb/Bark](https://github.com/Finb/Bark) | ★ 9,703 | [#377 新增推送 URL 和 Key 二维码展示](https://github.com/Finb/Bark/pull/377) | ✓ Merged |
+| [MemMachine/MemMachine](https://github.com/MemMachine/MemMachine) | ★ 3,101 | [#954 feat: use json-repair for LLM output parsing](https://github.com/MemMachine/MemMachine/pull/954) | ✓ Merged |
+| [ormar-orm/ormar](https://github.com/ormar-orm/ormar) | ★ 1,796 | [#297 add：SmallInteger()](https://github.com/ormar-orm/ormar/pull/297) | ✓ Merged |
 | [tortoise/aerich](https://github.com/tortoise/aerich) | ★ 1,084 | [#187 Enhancement: Inspectdb adds data types and exception handling. Models can also be generated if there are types that cannot be handled.](https://github.com/tortoise/aerich/pull/187) | ✓ Merged |
 | [ThinkInAIXYZ/go-mcp](https://github.com/ThinkInAIXYZ/go-mcp) | ★ 680 | [#183 New: Global middleware](https://github.com/ThinkInAIXYZ/go-mcp/pull/183) | ✓ Merged |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ★ 188,233 | [#14271 refactor(backend): migrate from httpx to httpx2](https://github.com/Significant-Gravitas/AutoGPT/pull/14271) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#10078 feat: add X-Accel-Buffering header to SSE streaming responses](https://github.com/agno-agi/agno/pull/10078) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#10021 feat: migrate core HTTP client from httpx to httpx2](https://github.com/agno-agi/agno/pull/10021) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#9893 feat: support background execution and reattach in the AG-UI interface](https://github.com/agno-agi/agno/pull/9893) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#9886 fix: reject duplicate caller-supplied run_id on AgentOS run creation](https://github.com/agno-agi/agno/pull/9886) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#9544 feat: move dynamic context (datetime/location) from system message to trailing message](https://github.com/agno-agi/agno/pull/9544) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#9540 fix: emit reasoning delta and completed events for native model reasoning in agent and team streaming](https://github.com/agno-agi/agno/pull/9540) | ○ Open |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,344 | [#9253 feat: surface team member activity in AG-UI via ACTIVITY_SNAPSHOT](https://github.com/agno-agi/agno/pull/9253) | ○ Open |
-| [lm-sys/FastChat](https://github.com/lm-sys/FastChat) | ★ 39,551 | [#3931 [HTTPXodus] migrate httpx to httpx2 (hard switch; closes #3929)](https://github.com/lm-sys/FastChat/pull/3931) | ○ Open |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | ★ 29,809 | [#7677 [HTTPXodus] migrate httpx to httpx2 (hard switch)](https://github.com/chroma-core/chroma/pull/7677) | ○ Open |
-| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | ★ 28,818 | [#14251 Python: migrate mcp connector to mcp 2.x](https://github.com/microsoft/semantic-kernel/pull/14251) | ○ Open |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ★ 188,334 | [#14271 refactor(backend): migrate from httpx to httpx2](https://github.com/Significant-Gravitas/AutoGPT/pull/14271) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#10078 feat: add X-Accel-Buffering header to SSE streaming responses](https://github.com/agno-agi/agno/pull/10078) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#10021 feat: migrate core HTTP client from httpx to httpx2](https://github.com/agno-agi/agno/pull/10021) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#9893 feat: support background execution and reattach in the AG-UI interface](https://github.com/agno-agi/agno/pull/9893) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#9886 fix: reject duplicate caller-supplied run_id on AgentOS run creation](https://github.com/agno-agi/agno/pull/9886) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#9544 feat: move dynamic context (datetime/location) from system message to trailing message](https://github.com/agno-agi/agno/pull/9544) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#9540 fix: emit reasoning delta and completed events for native model reasoning in agent and team streaming](https://github.com/agno-agi/agno/pull/9540) | ○ Open |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | ★ 43,420 | [#9253 feat: surface team member activity in AG-UI via ACTIVITY_SNAPSHOT](https://github.com/agno-agi/agno/pull/9253) | ○ Open |
+| [lm-sys/FastChat](https://github.com/lm-sys/FastChat) | ★ 39,550 | [#3931 [HTTPXodus] migrate httpx to httpx2 (hard switch; closes #3929)](https://github.com/lm-sys/FastChat/pull/3931) | ○ Open |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | ★ 29,842 | [#7677 [HTTPXodus] migrate httpx to httpx2 (hard switch)](https://github.com/chroma-core/chroma/pull/7677) | ○ Open |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | ★ 28,851 | [#14251 Python: migrate mcp connector to mcp 2.x](https://github.com/microsoft/semantic-kernel/pull/14251) | ○ Open |
 
 <div align="left">
   <img src="https://img.shields.io/badge/Merged-9-8957E5?style=flat-square&logo=github" alt="Merged pull requests"/>
